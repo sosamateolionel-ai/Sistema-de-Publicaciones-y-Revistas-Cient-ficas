@@ -137,7 +137,8 @@ El programa obtiene los siguientes resultados:
 
 ## Ejecución del proyecto
 
-![Uploading image.png…]()
+<img width="1300" height="738" alt="image" src="https://github.com/user-attachments/assets/bb47e78b-f0a1-4836-92a1-2c54061d7f7f" />
+<img width="1241" height="159" alt="image" src="https://github.com/user-attachments/assets/0c6cc42b-c88b-4fc9-8a23-fafedbe976ce" />
 
 ## Estructura del proyecto
 
